@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashwini Antad | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #090b18;
+    color: #fff;
+    line-height: 1.6;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(9,11,24,0.94);
+    border-bottom: 1px solid #252844;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 10%;
+    background: radial-gradient(circle at 80% 30%, #27205a 0%, #090b18 55%);
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.tag {
+    color: #c4b5fd;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+h1 span {
+    color: #a78bfa;
+}
+
+.hero-text p {
+    color: #b8bdd0;
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #7c3aed, #4f46e5);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    margin: 5px 8px 5px 0;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #6846d877;
+}
+
+.photo-frame {
+    width: 280px;
+    height: 280px;
+    padding: 7px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a78bfa, #38bdf8);
+    box-shadow: 0 0 45px #8060df55;
+    flex-shrink: 0;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #111329;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 38px;
+}
+
+.section-title span {
+    color: #a78bfa;
+}
+
+.about-card, .card {
+    background: #12152a;
+    border: 1px solid #292d4c;
+    padding: 28px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.about-card {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #c2c6d7;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #8b70ef;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b8bdd0;
+    font-size: 14px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.skill {
+    background: #171a35;
+    color: #c4b5fd;
+    border: 1px solid #51418b;
+    border-radius: 25px;
+    padding: 12px 22px;
+}
+
+.contact {
+    text-align: center;
+    background: #111329;
+}
+
+.contact p {
+    color: #c2c6d7;
+    margin: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #969bb1;
+    border-top: 1px solid #252844;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .photo-frame {
+        width: 220px;
+        height: 220px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Ashwini.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-text">
+        <div class="tag">WELCOME TO MY PORTFOLIO</div>
+        <h1>Hi, I'm <span>Ashwini Antad</span></h1>
+        <p>BCS Student | Aspiring Python Full Stack Developer</p>
+        <p>I'm passionate about technology, creativity and building meaningful digital experiences. I love learning new skills and turning ideas into reality.</p>
+        <a class="btn" href="#about">Explore My Profile</a>
+        <a class="btn" href="https://github.com/antadashwini85-hub" target="_blank">GitHub ↗</a>
+    </div>
+
+    <div class="photo-frame">
+        <img src="ashwini.jpg.jpeg" alt="Ashwini Antad Profile Photo">
+    </div>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-card">
+        <p>Hello! I'm Ashwini Antad, a Bachelor of Computer Science student. I am interested in web development and Python Full Stack Development. I enjoy exploring new technologies, improving my problem-solving skills and creating useful projects. My goal is to become a skilled software developer.</p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">My <span>Education</span></h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Bachelor of Computer Science</h3>
+            <p>D. B. F. Dayanand College, Solapur</p>
+            <p>Expected Graduation: 2027</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">React JS</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="grid">
+        <div class="card">
+            <h3>TruthLens</h3>
+            <p>A smart fake news verification project designed to classify news as Real, Fake, Misleading or Unverified.</p>
+        </div>
+        <div class="card">
+            <h3>Student Registration Portal</h3>
+            <p>A web-based student registration interface with form validation and student record management.</p>
+        </div>
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A responsive website showcasing my profile, education, skills and learning journey.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+    <p>Thank you for visiting my portfolio!</p>
+    <a class="btn" href="https://github.com/antadashwini85-hub" target="_blank">Visit My GitHub</a>
+</section>
+
+<footer>
+    © 2026 Ashwini Antad | Personal Portfolio
+</footer>
+
+</body>
+</html>
